@@ -1,8 +1,9 @@
 import os
 
+# Polish pass: escalated the list so the excuse-writing lands last.
 LINE = (
-    "My AI assistant now finishes my sentences, my emails, and occasionally "
-    "my excuses for not answering emails."
+    "My AI finishes my sentences, drafts my emails, and now writes "
+    "my excuses for not answering them."
 )
 
 
